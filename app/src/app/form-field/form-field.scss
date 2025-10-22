@@ -1,0 +1,27 @@
+.full-width {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+mat-form-field {
+  width: 100%;
+  
+  .mat-mdc-form-field-subscript-wrapper {
+    margin-top: 0.5rem;
+  }
+  
+  .mat-mdc-form-field-error {
+    font-size: 0.75rem;
+    font-weight: 500;
+  }
+  
+  .mat-mdc-text-field-wrapper {
+    border-radius: 8px;
+  }
+  
+  &.mat-focused {
+    .mat-mdc-form-field-focus-overlay {
+      background-color: rgba(59, 130, 246, 0.04);
+    }
+  }
+}

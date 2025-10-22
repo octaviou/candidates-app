@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Carlos",
+    "surname": "Mestre",
+    "seniority": "Senior",
+    "years": 8,
+    "availability": true
+  },
+  {
+    "id": 2,
+    "name": "Octavio",
+    "surname": "Imazio",
+    "seniority": "Senior",
+    "years": 8,
+    "availability": true
+  }
+]

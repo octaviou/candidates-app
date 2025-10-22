@@ -1,0 +1,1592 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/octavioimazio/projects/santander/client/.npmrc
+5 silly config load:file:/Users/octavioimazio/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @angular/platform-browser-dynamic
+8 verbose argv "install" "--save-dev" "@angular/platform-browser-dynamic" "--legacy-peer-deps"
+9 verbose logfile logs-max:10 dir:/Users/octavioimazio/projects/santander/client/.npm-cache/_logs/2025-10-19T07_44_04_988Z-
+10 verbose logfile /Users/octavioimazio/projects/santander/client/.npm-cache/_logs/2025-10-19T07_44_04_988Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @angular/platform-browser-dynamic@*
+15 silly packumentCache full:https://registry.npmjs.org/@angular%2fplatform-browser-dynamic cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@angular%2fplatform-browser-dynamic 745ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@angular%2fplatform-browser-dynamic set size:undefined disposed:false
+18 silly placeDep ROOT @angular/platform-browser-dynamic@20.3.6 OK for: candidates-app@1.0.0 want: *
+19 silly reify moves {}
+20 silly audit bulk request {
+20 silly audit   '@algolia/abtesting': [ '1.1.0' ],
+20 silly audit   '@algolia/client-abtesting': [ '5.35.0' ],
+20 silly audit   '@algolia/client-analytics': [ '5.35.0' ],
+20 silly audit   '@algolia/client-common': [ '5.35.0' ],
+20 silly audit   '@algolia/client-insights': [ '5.35.0' ],
+20 silly audit   '@algolia/client-personalization': [ '5.35.0' ],
+20 silly audit   '@algolia/client-query-suggestions': [ '5.35.0' ],
+20 silly audit   '@algolia/client-search': [ '5.35.0' ],
+20 silly audit   '@algolia/ingestion': [ '1.35.0' ],
+20 silly audit   '@algolia/monitoring': [ '1.35.0' ],
+20 silly audit   '@algolia/recommend': [ '5.35.0' ],
+20 silly audit   '@algolia/requester-browser-xhr': [ '5.35.0' ],
+20 silly audit   '@algolia/requester-fetch': [ '5.35.0' ],
+20 silly audit   '@algolia/requester-node-http': [ '5.35.0' ],
+20 silly audit   '@ampproject/remapping': [ '2.3.0' ],
+20 silly audit   '@angular-builders/common': [ '4.0.0' ],
+20 silly audit   '@angular-builders/jest': [ '20.0.0' ],
+20 silly audit   '@jest/schemas': [ '29.6.3', '30.0.5' ],
+20 silly audit   '@jest/types': [ '29.6.3', '30.2.0' ],
+20 silly audit   '@sinclair/typebox': [ '0.27.8', '0.34.41' ],
+20 silly audit   'ansi-styles': [ '4.3.0', '5.2.0', '6.2.3' ],
+20 silly audit   chalk: [ '4.1.2', '5.6.2' ],
+20 silly audit   'ci-info': [ '3.9.0', '4.3.1' ],
+20 silly audit   'jest-preset-angular': [ '14.6.0', '15.0.3' ],
+20 silly audit   'jest-util': [ '29.7.0', '30.2.0' ],
+20 silly audit   picomatch: [ '2.3.1', '4.0.3' ],
+20 silly audit   'pretty-format': [ '29.7.0', '30.2.0' ],
+20 silly audit   'supports-color': [ '7.2.0', '8.1.1' ],
+20 silly audit   '@angular-devkit/architect': [ '0.2003.6' ],
+20 silly audit   '@angular-devkit/build-angular': [ '20.3.6' ],
+20 silly audit   '@angular-devkit/build-webpack': [ '0.2003.6' ],
+20 silly audit   '@angular-devkit/core': [ '20.3.6' ],
+20 silly audit   '@angular-devkit/schematics': [ '20.3.6' ],
+20 silly audit   '@angular/build': [ '20.3.6' ],
+20 silly audit   '@angular/cdk': [ '20.2.9' ],
+20 silly audit   '@angular/cli': [ '20.3.6' ],
+20 silly audit   '@angular/common': [ '20.3.6' ],
+20 silly audit   '@angular/compiler': [ '20.3.6' ],
+20 silly audit   '@angular/compiler-cli': [ '20.3.6' ],
+20 silly audit   '@angular/core': [ '20.3.6' ],
+20 silly audit   '@angular/forms': [ '20.3.6' ],
+20 silly audit   '@angular/material': [ '20.2.9' ],
+20 silly audit   '@angular/platform-browser': [ '20.3.6' ],
+20 silly audit   '@angular/router': [ '20.3.6' ],
+20 silly audit   '@babel/code-frame': [ '7.27.1' ],
+20 silly audit   '@babel/compat-data': [ '7.28.4' ],
+20 silly audit   '@babel/core': [ '7.28.3' ],
+20 silly audit   'convert-source-map': [ '2.0.0', '1.9.0' ],
+20 silly audit   semver: [ '6.3.1', '5.7.2', '7.7.2', '7.7.3' ],
+20 silly audit   '@babel/generator': [ '7.28.3' ],
+20 silly audit   '@babel/helper-annotate-as-pure': [ '7.27.3' ],
+20 silly audit   '@babel/helper-compilation-targets': [ '7.27.2' ],
+20 silly audit   '@babel/helper-create-class-features-plugin': [ '7.28.3' ],
+20 silly audit   '@babel/helper-create-regexp-features-plugin': [ '7.27.1' ],
+20 silly audit   '@babel/helper-define-polyfill-provider': [ '0.6.5' ],
+20 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+20 silly audit   '@babel/helper-member-expression-to-functions': [ '7.27.1' ],
+20 silly audit   '@babel/helper-module-imports': [ '7.27.1' ],
+20 silly audit   '@babel/helper-module-transforms': [ '7.28.3' ],
+20 silly audit   '@babel/helper-optimise-call-expression': [ '7.27.1' ],
+20 silly audit   '@babel/helper-plugin-utils': [ '7.27.1' ],
+20 silly audit   '@babel/helper-remap-async-to-generator': [ '7.27.1' ],
+20 silly audit   '@babel/helper-replace-supers': [ '7.27.1' ],
+20 silly audit   '@babel/helper-skip-transparent-expression-wrappers': [ '7.27.1' ],
+20 silly audit   '@babel/helper-split-export-declaration': [ '7.24.7' ],
+20 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+20 silly audit   '@babel/helper-validator-identifier': [ '7.27.1' ],
+20 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+20 silly audit   '@babel/helper-wrap-function': [ '7.28.3' ],
+20 silly audit   '@babel/helpers': [ '7.28.4' ],
+20 silly audit   '@babel/parser': [ '7.28.4' ],
+20 silly audit   '@babel/plugin-bugfix-firefox-class-in-computed-class-key': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-bugfix-safari-class-field-initializer-scope': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly': [ '7.28.3' ],
+20 silly audit   '@babel/plugin-proposal-private-property-in-object': [ '7.21.0-placeholder-for-preset-env.2' ],
+20 silly audit   '@babel/plugin-syntax-async-generators': [ '7.8.4' ],
+20 silly audit   '@babel/plugin-syntax-bigint': [ '7.8.3' ],
+20 silly audit   '@babel/plugin-syntax-class-properties': [ '7.12.13' ],
+20 silly audit   '@babel/plugin-syntax-class-static-block': [ '7.14.5' ],
+20 silly audit   '@babel/plugin-syntax-import-assertions': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-syntax-import-attributes': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-syntax-import-meta': [ '7.10.4' ],
+20 silly audit   '@babel/plugin-syntax-json-strings': [ '7.8.3' ],
+20 silly audit   '@babel/plugin-syntax-jsx': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-syntax-logical-assignment-operators': [ '7.10.4' ],
+20 silly audit   '@babel/plugin-syntax-nullish-coalescing-operator': [ '7.8.3' ],
+20 silly audit   '@babel/plugin-syntax-numeric-separator': [ '7.10.4' ],
+20 silly audit   '@babel/plugin-syntax-object-rest-spread': [ '7.8.3' ],
+20 silly audit   '@babel/plugin-syntax-optional-catch-binding': [ '7.8.3' ],
+20 silly audit   '@babel/plugin-syntax-optional-chaining': [ '7.8.3' ],
+20 silly audit   '@babel/plugin-syntax-private-property-in-object': [ '7.14.5' ],
+20 silly audit   '@babel/plugin-syntax-top-level-await': [ '7.14.5' ],
+20 silly audit   '@babel/plugin-syntax-typescript': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-syntax-unicode-sets-regex': [ '7.18.6' ],
+20 silly audit   '@babel/plugin-transform-arrow-functions': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-async-generator-functions': [ '7.28.0' ],
+20 silly audit   '@babel/plugin-transform-async-to-generator': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-block-scoped-functions': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-block-scoping': [ '7.28.4' ],
+20 silly audit   '@babel/plugin-transform-class-properties': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-class-static-block': [ '7.28.3' ],
+20 silly audit   '@babel/plugin-transform-classes': [ '7.28.4' ],
+20 silly audit   '@babel/plugin-transform-computed-properties': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-destructuring': [ '7.28.0' ],
+20 silly audit   '@babel/plugin-transform-dotall-regex': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-duplicate-keys': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-duplicate-named-capturing-groups-regex': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-dynamic-import': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-explicit-resource-management': [ '7.28.0' ],
+20 silly audit   '@babel/plugin-transform-exponentiation-operator': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-export-namespace-from': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-for-of': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-function-name': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-json-strings': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-literals': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-logical-assignment-operators': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-member-expression-literals': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-modules-amd': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-modules-commonjs': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-modules-systemjs': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-modules-umd': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-named-capturing-groups-regex': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-new-target': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-nullish-coalescing-operator': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-numeric-separator': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-object-rest-spread': [ '7.28.4' ],
+20 silly audit   '@babel/plugin-transform-object-super': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-optional-catch-binding': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-optional-chaining': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-parameters': [ '7.27.7' ],
+20 silly audit   '@babel/plugin-transform-private-methods': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-private-property-in-object': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-property-literals': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-regenerator': [ '7.28.4' ],
+20 silly audit   '@babel/plugin-transform-regexp-modifiers': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-reserved-words': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-runtime': [ '7.28.3' ],
+20 silly audit   '@babel/plugin-transform-shorthand-properties': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-spread': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-sticky-regex': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-template-literals': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-typeof-symbol': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-unicode-escapes': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-unicode-property-regex': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-unicode-regex': [ '7.27.1' ],
+20 silly audit   '@babel/plugin-transform-unicode-sets-regex': [ '7.27.1' ],
+20 silly audit   '@babel/preset-env': [ '7.28.3' ],
+20 silly audit   '@babel/preset-modules': [ '0.1.6-no-external-plugins' ],
+20 silly audit   '@babel/runtime': [ '7.28.3' ],
+20 silly audit   '@babel/template': [ '7.27.2' ],
+20 silly audit   '@babel/traverse': [ '7.28.4' ],
+20 silly audit   '@babel/types': [ '7.28.4' ],
+20 silly audit   '@bcoe/v8-coverage': [ '0.2.3' ],
+20 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+20 silly audit   '@jridgewell/trace-mapping': [ '0.3.9', '0.3.31' ],
+20 silly audit   '@discoveryjs/json-ext': [ '0.6.3' ],
+20 silly audit   '@emnapi/core': [ '1.5.0' ],
+20 silly audit   '@emnapi/runtime': [ '1.5.0' ],
+20 silly audit   '@emnapi/wasi-threads': [ '1.1.0' ],
+20 silly audit   '@esbuild/aix-ppc64': [ '0.25.9' ],
+20 silly audit   '@esbuild/android-arm': [ '0.25.9' ],
+20 silly audit   '@esbuild/android-arm64': [ '0.25.9' ],
+20 silly audit   '@esbuild/android-x64': [ '0.25.9' ],
+20 silly audit   '@esbuild/darwin-arm64': [ '0.25.9' ],
+20 silly audit   '@esbuild/darwin-x64': [ '0.25.9' ],
+20 silly audit   '@esbuild/freebsd-arm64': [ '0.25.9' ],
+20 silly audit   '@esbuild/freebsd-x64': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-arm': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-arm64': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-ia32': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-loong64': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-mips64el': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-ppc64': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-riscv64': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-s390x': [ '0.25.9' ],
+20 silly audit   '@esbuild/linux-x64': [ '0.25.9' ],
+20 silly audit   '@esbuild/netbsd-arm64': [ '0.25.9' ],
+20 silly audit   '@esbuild/netbsd-x64': [ '0.25.9' ],
+20 silly audit   '@esbuild/openbsd-arm64': [ '0.25.9' ],
+20 silly audit   '@esbuild/openbsd-x64': [ '0.25.9' ],
+20 silly audit   '@esbuild/openharmony-arm64': [ '0.25.9' ],
+20 silly audit   '@esbuild/sunos-x64': [ '0.25.9' ],
+20 silly audit   '@esbuild/win32-arm64': [ '0.25.9' ],
+20 silly audit   '@esbuild/win32-ia32': [ '0.25.9' ],
+20 silly audit   '@esbuild/win32-x64': [ '0.25.9' ],
+20 silly audit   '@inquirer/ansi': [ '1.0.1' ],
+20 silly audit   '@inquirer/checkbox': [ '4.3.0' ],
+20 silly audit   '@inquirer/confirm': [ '5.1.14' ],
+20 silly audit   '@inquirer/core': [ '10.3.0' ],
+20 silly audit   '@inquirer/editor': [ '4.2.21' ],
+20 silly audit   '@inquirer/expand': [ '4.0.21' ],
+20 silly audit   '@inquirer/external-editor': [ '1.0.2' ],
+20 silly audit   '@inquirer/figures': [ '1.0.14' ],
+20 silly audit   '@inquirer/input': [ '4.2.5' ],
+20 silly audit   '@inquirer/number': [ '3.0.21' ],
+20 silly audit   '@inquirer/password': [ '4.0.21' ],
+20 silly audit   '@inquirer/prompts': [ '7.8.2' ],
+20 silly audit   '@inquirer/rawlist': [ '4.1.9' ],
+20 silly audit   '@inquirer/search': [ '3.2.0' ],
+20 silly audit   '@inquirer/select': [ '4.4.0' ],
+20 silly audit   '@inquirer/type': [ '3.0.9' ],
+20 silly audit   '@isaacs/balanced-match': [ '4.0.1' ],
+20 silly audit   '@isaacs/brace-expansion': [ '5.0.0' ],
+20 silly audit   '@isaacs/cliui': [ '8.0.2' ],
+20 silly audit   'emoji-regex': [ '9.2.2', '10.6.0', '8.0.0' ],
+20 silly audit   'string-width': [ '5.1.2', '4.2.3', '7.2.0' ],
+20 silly audit   'wrap-ansi': [ '8.1.0', '9.0.2', '7.0.0', '6.2.0' ],
+20 silly audit   '@isaacs/fs-minipass': [ '4.0.1' ],
+20 silly audit   '@istanbuljs/load-nyc-config': [ '1.1.0' ],
+20 silly audit   argparse: [ '1.0.10', '2.0.1' ],
+20 silly audit   'find-up': [ '4.1.0', '5.0.0' ],
+20 silly audit   'js-yaml': [ '3.14.1', '4.1.0' ],
+20 silly audit   'locate-path': [ '5.0.0', '6.0.0' ],
+20 silly audit   'p-limit': [ '2.3.0', '3.1.0' ],
+20 silly audit   'p-locate': [ '4.1.0', '5.0.0' ],
+20 silly audit   'resolve-from': [ '5.0.0', '4.0.0' ],
+20 silly audit   '@istanbuljs/schema': [ '0.1.3' ],
+20 silly audit   '@jest/console': [ '30.2.0' ],
+20 silly audit   '@jest/core': [ '30.2.0' ],
+20 silly audit   'ansi-escapes': [ '4.3.2', '7.1.1' ],
+20 silly audit   'type-fest': [ '0.21.3', '4.41.0' ],
+20 silly audit   '@jest/diff-sequences': [ '30.0.1' ],
+20 silly audit   '@jest/environment': [ '30.2.0', '29.7.0' ],
+20 silly audit   '@jest/environment-jsdom-abstract': [ '30.2.0' ],
+20 silly audit   '@jest/expect': [ '30.2.0' ],
+20 silly audit   '@jest/expect-utils': [ '30.2.0' ],
+20 silly audit   '@jest/fake-timers': [ '30.2.0', '29.7.0' ],
+20 silly audit   '@jest/get-type': [ '30.1.0' ],
+20 silly audit   '@jest/globals': [ '30.2.0' ],
+20 silly audit   '@jest/pattern': [ '30.0.1' ],
+20 silly audit   '@jest/reporters': [ '30.2.0' ],
+20 silly audit   'jest-worker': [ '30.2.0', '27.5.1' ],
+20 silly audit   '@jest/snapshot-utils': [ '30.2.0' ],
+20 silly audit   '@jest/source-map': [ '30.0.1' ],
+20 silly audit   '@jest/test-result': [ '30.2.0' ],
+20 silly audit   '@jest/test-sequencer': [ '30.2.0' ],
+20 silly audit   '@jest/transform': [ '30.2.0' ],
+20 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+20 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+20 silly audit   '@jridgewell/source-map': [ '0.3.11' ],
+20 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+20 silly audit   '@jsonjoy.com/base64': [ '1.1.2' ],
+20 silly audit   '@jsonjoy.com/buffers': [ '1.2.1' ],
+20 silly audit   '@jsonjoy.com/codegen': [ '1.0.0' ],
+20 silly audit   '@jsonjoy.com/json-pack': [ '1.21.0' ],
+20 silly audit   '@jsonjoy.com/json-pointer': [ '1.0.2' ],
+20 silly audit   '@jsonjoy.com/util': [ '1.9.0' ],
+20 silly audit   '@leichtgewicht/ip-codec': [ '2.0.5' ],
+20 silly audit   '@listr2/prompt-adapter-inquirer': [ '3.0.1' ],
+20 silly audit   '@lmdb/lmdb-darwin-arm64': [ '3.4.2' ],
+20 silly audit   '@lmdb/lmdb-darwin-x64': [ '3.4.2' ],
+20 silly audit   '@lmdb/lmdb-linux-arm': [ '3.4.2' ],
+20 silly audit   '@lmdb/lmdb-linux-arm64': [ '3.4.2' ],
+20 silly audit   '@lmdb/lmdb-linux-x64': [ '3.4.2' ],
+20 silly audit   '@lmdb/lmdb-win32-arm64': [ '3.4.2' ],
+20 silly audit   '@lmdb/lmdb-win32-x64': [ '3.4.2' ],
+20 silly audit   '@modelcontextprotocol/sdk': [ '1.17.3' ],
+20 silly audit   ajv: [ '6.12.6', '8.17.1' ],
+20 silly audit   'json-schema-traverse': [ '0.4.1', '1.0.0' ],
+20 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-arm64': [ '3.0.3' ],
+20 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-x64': [ '3.0.3' ],
+20 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm': [ '3.0.3' ],
+20 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm64': [ '3.0.3' ],
+20 silly audit   '@msgpackr-extract/msgpackr-extract-linux-x64': [ '3.0.3' ],
+20 silly audit   '@msgpackr-extract/msgpackr-extract-win32-x64': [ '3.0.3' ],
+20 silly audit   '@napi-rs/nice': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-android-arm-eabi': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-android-arm64': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-darwin-arm64': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-darwin-x64': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-freebsd-x64': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-linux-arm-gnueabihf': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-linux-arm64-gnu': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-linux-arm64-musl': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-linux-ppc64-gnu': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-linux-riscv64-gnu': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-linux-s390x-gnu': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-linux-x64-gnu': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-linux-x64-musl': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-openharmony-arm64': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-win32-arm64-msvc': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-win32-ia32-msvc': [ '1.1.1' ],
+20 silly audit   '@napi-rs/nice-win32-x64-msvc': [ '1.1.1' ],
+20 silly audit   '@napi-rs/wasm-runtime': [ '0.2.12' ],
+20 silly audit   '@ngtools/webpack': [ '20.3.6' ],
+20 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+20 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+20 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+20 silly audit   '@npmcli/agent': [ '3.0.0' ],
+20 silly audit   'lru-cache': [ '10.4.3', '11.2.2', '5.1.1' ],
+20 silly audit   '@npmcli/fs': [ '4.0.0' ],
+20 silly audit   '@npmcli/git': [ '6.0.3' ],
+20 silly audit   isexe: [ '3.1.1', '2.0.0' ],
+20 silly audit   which: [ '5.0.0', '2.0.2' ],
+20 silly audit   '@npmcli/installed-package-contents': [ '3.0.0' ],
+20 silly audit   '@npmcli/node-gyp': [ '4.0.0' ],
+20 silly audit   '@npmcli/package-json': [ '6.2.0' ],
+20 silly audit   'hosted-git-info': [ '8.1.0', '9.0.2' ],
+20 silly audit   '@npmcli/promise-spawn': [ '8.0.3' ],
+20 silly audit   '@npmcli/redact': [ '3.2.2' ],
+20 silly audit   '@npmcli/run-script': [ '9.1.0' ],
+20 silly audit   '@parcel/watcher': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-android-arm64': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-darwin-arm64': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-darwin-x64': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-freebsd-x64': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-linux-arm-glibc': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-linux-arm-musl': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-linux-arm64-glibc': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-linux-arm64-musl': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-linux-x64-glibc': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-linux-x64-musl': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-win32-arm64': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-win32-ia32': [ '2.5.1' ],
+20 silly audit   '@parcel/watcher-win32-x64': [ '2.5.1' ],
+20 silly audit   'detect-libc': [ '1.0.3', '2.1.2' ],
+20 silly audit   'node-addon-api': [ '7.1.1', '6.1.0' ],
+20 silly audit   '@pkgjs/parseargs': [ '0.11.0' ],
+20 silly audit   '@pkgr/core': [ '0.2.9' ],
+20 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-android-arm64': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-darwin-arm64': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-darwin-x64': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-freebsd-x64': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.52.3' ],
+20 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.52.3' ],
+20 silly audit   '@schematics/angular': [ '20.3.6' ],
+20 silly audit   '@sigstore/bundle': [ '3.1.0' ],
+20 silly audit   '@sigstore/core': [ '2.0.0' ],
+20 silly audit   '@sigstore/protobuf-specs': [ '0.4.3' ],
+20 silly audit   '@sigstore/sign': [ '3.1.0' ],
+20 silly audit   '@sigstore/tuf': [ '3.1.1' ],
+20 silly audit   '@sigstore/verify': [ '2.1.1' ],
+20 silly audit   '@sinonjs/commons': [ '3.0.1' ],
+20 silly audit   '@sinonjs/fake-timers': [ '13.0.5', '10.3.0' ],
+20 silly audit   '@tootallnate/once': [ '2.0.0' ],
+20 silly audit   '@tsconfig/node10': [ '1.0.11' ],
+20 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+20 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+20 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+20 silly audit   '@tufjs/canonical-json': [ '2.0.0' ],
+20 silly audit   '@tufjs/models': [ '3.0.1' ],
+20 silly audit   '@tybys/wasm-util': [ '0.10.1' ],
+20 silly audit   '@types/babel__core': [ '7.20.5' ],
+20 silly audit   '@types/babel__generator': [ '7.27.0' ],
+20 silly audit   '@types/babel__template': [ '7.4.4' ],
+20 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+20 silly audit   '@types/body-parser': [ '1.19.6' ],
+20 silly audit   '@types/bonjour': [ '3.5.13' ],
+20 silly audit   '@types/connect': [ '3.4.38' ],
+20 silly audit   '@types/connect-history-api-fallback': [ '1.5.4' ],
+20 silly audit   '@types/eslint': [ '9.6.1' ],
+20 silly audit   '@types/eslint-scope': [ '3.7.7' ],
+20 silly audit   '@types/estree': [ '1.0.8' ],
+20 silly audit   '@types/express': [ '4.17.23' ],
+20 silly audit   '@types/express-serve-static-core': [ '4.19.7' ],
+20 silly audit   '@types/http-errors': [ '2.0.5' ],
+20 silly audit   '@types/http-proxy': [ '1.17.16' ],
+20 silly audit   '@types/istanbul-lib-coverage': [ '2.0.6' ],
+20 silly audit   '@types/istanbul-lib-report': [ '3.0.3' ],
+20 silly audit   '@types/istanbul-reports': [ '3.0.4' ],
+20 silly audit   '@types/jest': [ '30.0.0' ],
+20 silly audit   '@types/jsdom': [ '21.1.7', '20.0.1' ],
+20 silly audit   entities: [ '6.0.1', '4.5.0' ],
+20 silly audit   parse5: [ '7.3.0', '8.0.0' ],
+20 silly audit   '@types/json-schema': [ '7.0.15' ],
+20 silly audit   '@types/mime': [ '1.3.5' ],
+20 silly audit   '@types/node': [ '24.8.1' ],
+20 silly audit   '@types/node-forge': [ '1.3.14' ],
+20 silly audit   '@types/qs': [ '6.14.0' ],
+20 silly audit   '@types/range-parser': [ '1.2.7' ],
+20 silly audit   '@types/retry': [ '0.12.2' ],
+20 silly audit   '@types/send': [ '1.2.0', '0.17.5' ],
+20 silly audit   '@types/serve-index': [ '1.9.4' ],
+20 silly audit   '@types/serve-static': [ '1.15.9' ],
+20 silly audit   '@types/sockjs': [ '0.3.36' ],
+20 silly audit   '@types/stack-utils': [ '2.0.3' ],
+20 silly audit   '@types/tough-cookie': [ '4.0.5' ],
+20 silly audit   '@types/ws': [ '8.18.1' ],
+20 silly audit   '@types/yargs': [ '17.0.33' ],
+20 silly audit   '@types/yargs-parser': [ '21.0.3' ],
+20 silly audit   '@ungap/structured-clone': [ '1.3.0' ],
+20 silly audit   '@unrs/resolver-binding-android-arm-eabi': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-android-arm64': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-darwin-arm64': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-darwin-x64': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-freebsd-x64': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-arm-gnueabihf': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-arm-musleabihf': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-arm64-gnu': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-arm64-musl': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-ppc64-gnu': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-riscv64-gnu': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-riscv64-musl': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-s390x-gnu': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-x64-gnu': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-linux-x64-musl': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-wasm32-wasi': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-win32-arm64-msvc': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-win32-ia32-msvc': [ '1.11.1' ],
+20 silly audit   '@unrs/resolver-binding-win32-x64-msvc': [ '1.11.1' ],
+20 silly audit   '@vitejs/plugin-basic-ssl': [ '2.1.0' ],
+20 silly audit   '@webassemblyjs/ast': [ '1.14.1' ],
+20 silly audit   '@webassemblyjs/floating-point-hex-parser': [ '1.13.2' ],
+20 silly audit   '@webassemblyjs/helper-api-error': [ '1.13.2' ],
+20 silly audit   '@webassemblyjs/helper-buffer': [ '1.14.1' ],
+20 silly audit   '@webassemblyjs/helper-numbers': [ '1.13.2' ],
+20 silly audit   '@webassemblyjs/helper-wasm-bytecode': [ '1.13.2' ],
+20 silly audit   '@webassemblyjs/helper-wasm-section': [ '1.14.1' ],
+20 silly audit   '@webassemblyjs/ieee754': [ '1.13.2' ],
+20 silly audit   '@webassemblyjs/leb128': [ '1.13.2' ],
+20 silly audit   '@webassemblyjs/utf8': [ '1.13.2' ],
+20 silly audit   '@webassemblyjs/wasm-edit': [ '1.14.1' ],
+20 silly audit   '@webassemblyjs/wasm-gen': [ '1.14.1' ],
+20 silly audit   '@webassemblyjs/wasm-opt': [ '1.14.1' ],
+20 silly audit   '@webassemblyjs/wasm-parser': [ '1.14.1' ],
+20 silly audit   '@webassemblyjs/wast-printer': [ '1.14.1' ],
+20 silly audit   '@xtuc/ieee754': [ '1.2.0' ],
+20 silly audit   '@xtuc/long': [ '4.2.2' ],
+20 silly audit   '@yarnpkg/lockfile': [ '1.1.0' ],
+20 silly audit   abab: [ '2.0.6' ],
+20 silly audit   abbrev: [ '3.0.1' ],
+20 silly audit   accepts: [ '2.0.0', '1.3.8' ],
+20 silly audit   acorn: [ '8.15.0' ],
+20 silly audit   'acorn-globals': [ '7.0.1' ],
+20 silly audit   'acorn-import-phases': [ '1.0.4' ],
+20 silly audit   'acorn-walk': [ '8.3.4' ],
+20 silly audit   'adjust-sourcemap-loader': [ '4.0.0' ],
+20 silly audit   'loader-utils': [ '2.0.4', '3.3.1' ],
+20 silly audit   'agent-base': [ '7.1.4', '6.0.2' ],
+20 silly audit   'ajv-formats': [ '3.0.1', '2.1.1' ],
+20 silly audit   'ajv-keywords': [ '5.1.0' ],
+20 silly audit   algoliasearch: [ '5.35.0' ],
+20 silly audit   'ansi-colors': [ '4.1.3' ],
+20 silly audit   'ansi-html-community': [ '0.0.8' ],
+20 silly audit   'ansi-regex': [ '6.2.2', '5.0.1' ],
+20 silly audit   anymatch: [ '3.1.3' ],
+20 silly audit   arg: [ '4.1.3' ],
+20 silly audit   'array-flatten': [ '1.1.1' ],
+20 silly audit   asynckit: [ '0.4.0' ],
+20 silly audit   autoprefixer: [ '10.4.21' ],
+20 silly audit   'babel-jest': [ '30.2.0' ],
+20 silly audit   'babel-loader': [ '10.0.0' ],
+20 silly audit   'babel-plugin-istanbul': [ '7.0.1' ],
+20 silly audit   'babel-plugin-jest-hoist': [ '30.2.0' ],
+20 silly audit   'babel-plugin-polyfill-corejs2': [ '0.4.14' ],
+20 silly audit   'babel-plugin-polyfill-corejs3': [ '0.13.0' ],
+20 silly audit   'babel-plugin-polyfill-regenerator': [ '0.6.5' ],
+20 silly audit   'babel-preset-current-node-syntax': [ '1.2.0' ],
+20 silly audit   'babel-preset-jest': [ '30.2.0' ],
+20 silly audit   'balanced-match': [ '1.0.2' ],
+20 silly audit   'baseline-browser-mapping': [ '2.8.17' ],
+20 silly audit   batch: [ '0.6.1' ],
+20 silly audit   beasties: [ '0.3.5' ],
+20 silly audit   'big.js': [ '5.2.2' ],
+20 silly audit   'binary-extensions': [ '2.3.0' ],
+20 silly audit   'body-parser': [ '2.2.0', '1.20.3' ],
+20 silly audit   'iconv-lite': [ '0.6.3', '0.7.0', '0.4.24' ],
+20 silly audit   'bonjour-service': [ '1.3.0' ],
+20 silly audit   boolbase: [ '1.0.0' ],
+20 silly audit   'brace-expansion': [ '2.0.2', '1.1.12' ],
+20 silly audit   braces: [ '3.0.3' ],
+20 silly audit   browserslist: [ '4.26.3' ],
+20 silly audit   'bs-logger': [ '0.2.6' ],
+20 silly audit   bser: [ '2.1.1' ],
+20 silly audit   'buffer-from': [ '1.1.2' ],
+20 silly audit   'bundle-name': [ '4.1.0' ],
+20 silly audit   bytes: [ '3.1.2' ],
+20 silly audit   cacache: [ '19.0.1' ],
+20 silly audit   chownr: [ '3.0.0', '2.0.0' ],
+20 silly audit   tar: [ '7.5.1', '6.2.1' ],
+20 silly audit   yallist: [ '5.0.0', '4.0.0', '3.1.1' ],
+20 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+20 silly audit   'call-bound': [ '1.0.4' ],
+20 silly audit   callsites: [ '3.1.0' ],
+20 silly audit   camelcase: [ '5.3.1', '6.3.0' ],
+20 silly audit   'caniuse-lite': [ '1.0.30001751' ],
+20 silly audit   'char-regex': [ '1.0.2' ],
+20 silly audit   chardet: [ '2.1.0' ],
+20 silly audit   chokidar: [ '4.0.3', '3.6.0' ],
+20 silly audit   'chrome-trace-event': [ '1.0.4' ],
+20 silly audit   'cjs-module-lexer': [ '2.1.0' ],
+20 silly audit   'cli-cursor': [ '5.0.0' ],
+20 silly audit   'cli-spinners': [ '2.9.2' ],
+20 silly audit   'cli-truncate': [ '4.0.0' ],
+20 silly audit   'cli-width': [ '4.1.0' ],
+20 silly audit   cliui: [ '9.0.1', '8.0.1' ],
+20 silly audit   'clone-deep': [ '4.0.1' ],
+20 silly audit   'is-plain-object': [ '2.0.4', '5.0.0' ],
+20 silly audit   co: [ '4.6.0' ],
+20 silly audit   'collect-v8-coverage': [ '1.0.3' ],
+20 silly audit   'color-convert': [ '2.0.1' ],
+20 silly audit   'color-name': [ '1.1.4' ],
+20 silly audit   colorette: [ '2.0.20' ],
+20 silly audit   'combined-stream': [ '1.0.8' ],
+20 silly audit   commander: [ '2.20.3' ],
+20 silly audit   compressible: [ '2.0.18' ],
+20 silly audit   compression: [ '1.8.1' ],
+20 silly audit   debug: [ '2.6.9', '4.4.3' ],
+20 silly audit   ms: [ '2.0.0', '2.1.3' ],
+20 silly audit   negotiator: [ '0.6.4', '1.0.0', '0.6.3' ],
+20 silly audit   'concat-map': [ '0.0.1' ],
+20 silly audit   'connect-history-api-fallback': [ '2.0.0' ],
+20 silly audit   'content-disposition': [ '1.0.0', '0.5.4' ],
+20 silly audit   'content-type': [ '1.0.5' ],
+20 silly audit   cookie: [ '0.7.2', '0.7.1' ],
+20 silly audit   'cookie-signature': [ '1.2.2', '1.0.6' ],
+20 silly audit   'copy-anything': [ '2.0.6' ],
+20 silly audit   'copy-webpack-plugin': [ '13.0.1' ],
+20 silly audit   'core-js-compat': [ '3.46.0' ],
+20 silly audit   'core-util-is': [ '1.0.3' ],
+20 silly audit   cors: [ '2.8.5' ],
+20 silly audit   cosmiconfig: [ '9.0.0' ],
+20 silly audit   'create-require': [ '1.1.1' ],
+20 silly audit   'cross-spawn': [ '7.0.6' ],
+20 silly audit   'css-loader': [ '7.1.2' ],
+20 silly audit   'css-select': [ '6.0.0' ],
+20 silly audit   'css-what': [ '7.0.0' ],
+20 silly audit   cssesc: [ '3.0.0' ],
+20 silly audit   cssom: [ '0.5.0', '0.3.8' ],
+20 silly audit   cssstyle: [ '2.3.0' ],
+20 silly audit   'data-urls': [ '3.0.2' ],
+20 silly audit   'decimal.js': [ '10.6.0' ],
+20 silly audit   dedent: [ '1.7.0' ],
+20 silly audit   deepmerge: [ '4.3.1' ],
+20 silly audit   'default-browser': [ '5.2.1' ],
+20 silly audit   'default-browser-id': [ '5.0.0' ],
+20 silly audit   'define-lazy-prop': [ '3.0.0' ],
+20 silly audit   'delayed-stream': [ '1.0.0' ],
+20 silly audit   depd: [ '2.0.0', '1.1.2' ],
+20 silly audit   destroy: [ '1.2.0' ],
+20 silly audit   'detect-newline': [ '3.1.0' ],
+20 silly audit   'detect-node': [ '2.1.0' ],
+20 silly audit   diff: [ '4.0.2' ],
+20 silly audit   'dns-packet': [ '5.6.1' ],
+20 silly audit   'dom-serializer': [ '2.0.0' ],
+20 silly audit   domelementtype: [ '2.3.0' ],
+20 silly audit   domexception: [ '4.0.0' ],
+20 silly audit   domhandler: [ '5.0.3' ],
+20 silly audit   domutils: [ '3.2.2' ],
+20 silly audit   'dunder-proto': [ '1.0.1' ],
+20 silly audit   eastasianwidth: [ '0.2.0' ],
+20 silly audit   'ee-first': [ '1.1.1' ],
+20 silly audit   'electron-to-chromium': [ '1.5.237' ],
+20 silly audit   emittery: [ '0.13.1' ],
+20 silly audit   'emojis-list': [ '3.0.0' ],
+20 silly audit   encodeurl: [ '2.0.0', '1.0.2' ],
+20 silly audit   encoding: [ '0.1.13' ],
+20 silly audit   'enhanced-resolve': [ '5.18.3' ],
+20 silly audit   'env-paths': [ '2.2.1' ],
+20 silly audit   environment: [ '1.1.0' ],
+20 silly audit   'err-code': [ '2.0.3' ],
+20 silly audit   errno: [ '0.1.8' ],
+20 silly audit   'error-ex': [ '1.3.4' ],
+20 silly audit   'es-define-property': [ '1.0.1' ],
+20 silly audit   'es-errors': [ '1.3.0' ],
+20 silly audit   'es-module-lexer': [ '1.7.0' ],
+20 silly audit   'es-object-atoms': [ '1.1.1' ],
+20 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+20 silly audit   esbuild: [ '0.25.9' ],
+20 silly audit   'esbuild-wasm': [ '0.25.9' ],
+20 silly audit   escalade: [ '3.2.0' ],
+20 silly audit   'escape-html': [ '1.0.3' ],
+20 silly audit   'escape-string-regexp': [ '2.0.0' ],
+20 silly audit   escodegen: [ '2.1.0' ],
+20 silly audit   estraverse: [ '5.3.0', '4.3.0' ],
+20 silly audit   'source-map': [ '0.6.1', '0.7.6' ],
+20 silly audit   'eslint-scope': [ '5.1.1' ],
+20 silly audit   esprima: [ '4.0.1' ],
+20 silly audit   esrecurse: [ '4.3.0' ],
+20 silly audit   esutils: [ '2.0.3' ],
+20 silly audit   etag: [ '1.8.1' ],
+20 silly audit   eventemitter3: [ '4.0.7', '5.0.1' ],
+20 silly audit   events: [ '3.3.0' ],
+20 silly audit   eventsource: [ '3.0.7' ],
+20 silly audit   'eventsource-parser': [ '3.0.6' ],
+20 silly audit   execa: [ '5.1.1' ],
+20 silly audit   onetime: [ '5.1.2', '7.0.0' ],
+20 silly audit   'signal-exit': [ '3.0.7', '4.1.0' ],
+20 silly audit   'exit-x': [ '0.2.2' ],
+20 silly audit   expect: [ '30.2.0' ],
+20 silly audit   'exponential-backoff': [ '3.1.3' ],
+20 silly audit   express: [ '5.1.0', '4.21.2' ],
+20 silly audit   'express-rate-limit': [ '7.5.1' ],
+20 silly audit   'fast-deep-equal': [ '3.1.3' ],
+20 silly audit   'fast-glob': [ '3.3.3' ],
+20 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+20 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+20 silly audit   'fast-uri': [ '3.1.0' ],
+20 silly audit   fastq: [ '1.19.1' ],
+20 silly audit   'faye-websocket': [ '0.11.4' ],
+20 silly audit   'fb-watchman': [ '2.0.2' ],
+20 silly audit   fdir: [ '6.5.0' ],
+20 silly audit   'fill-range': [ '7.1.1' ],
+20 silly audit   finalhandler: [ '2.1.0', '1.3.1' ],
+20 silly audit   flat: [ '5.0.2' ],
+20 silly audit   'follow-redirects': [ '1.15.11' ],
+20 silly audit   'foreground-child': [ '3.3.1' ],
+20 silly audit   'form-data': [ '4.0.4' ],
+20 silly audit   'mime-db': [ '1.52.0', '1.54.0' ],
+20 silly audit   'mime-types': [ '2.1.35', '3.0.1' ],
+20 silly audit   forwarded: [ '0.2.0' ],
+20 silly audit   'fraction.js': [ '4.3.7' ],
+20 silly audit   fresh: [ '2.0.0', '0.5.2' ],
+20 silly audit   'fs-minipass': [ '3.0.3', '2.1.0' ],
+20 silly audit   'fs.realpath': [ '1.0.0' ],
+20 silly audit   fsevents: [ '2.3.3' ],
+20 silly audit   'function-bind': [ '1.1.2' ],
+20 silly audit   gensync: [ '1.0.0-beta.2' ],
+20 silly audit   'get-caller-file': [ '2.0.5' ],
+20 silly audit   'get-east-asian-width': [ '1.4.0' ],
+20 silly audit   'get-intrinsic': [ '1.3.0' ],
+20 silly audit   'get-package-type': [ '0.1.0' ],
+20 silly audit   'get-proto': [ '1.0.1' ],
+20 silly audit   'get-stream': [ '6.0.1' ],
+20 silly audit   glob: [ '10.4.5', '7.2.3' ],
+20 silly audit   'glob-to-regex.js': [ '1.2.0' ],
+20 silly audit   'glob-to-regexp': [ '0.4.1' ],
+20 silly audit   gopd: [ '1.2.0' ],
+20 silly audit   'graceful-fs': [ '4.2.11' ],
+20 silly audit   'handle-thing': [ '2.0.1' ],
+20 silly audit   handlebars: [ '4.7.8' ],
+20 silly audit   'has-flag': [ '4.0.0' ],
+20 silly audit   'has-symbols': [ '1.1.0' ],
+20 silly audit   'has-tostringtag': [ '1.0.2' ],
+20 silly audit   hasown: [ '2.0.2' ],
+20 silly audit   'hpack.js': [ '2.1.6' ],
+20 silly audit   'readable-stream': [ '2.3.8', '3.6.2' ],
+20 silly audit   'safe-buffer': [ '5.1.2', '5.2.1' ],
+20 silly audit   string_decoder: [ '1.1.1', '1.3.0' ],
+20 silly audit   'html-encoding-sniffer': [ '3.0.0' ],
+20 silly audit   'html-escaper': [ '2.0.2' ],
+20 silly audit   htmlparser2: [ '10.0.0' ],
+20 silly audit   'http-cache-semantics': [ '4.2.0' ],
+20 silly audit   'http-deceiver': [ '1.2.7' ],
+20 silly audit   'http-errors': [ '2.0.0', '1.6.3' ],
+20 silly audit   statuses: [ '2.0.1', '1.5.0', '2.0.2' ],
+20 silly audit   'http-parser-js': [ '0.5.10' ],
+20 silly audit   'http-proxy': [ '1.18.1' ],
+20 silly audit   'http-proxy-agent': [ '7.0.2', '5.0.0' ],
+20 silly audit   'http-proxy-middleware': [ '3.0.5', '2.0.9' ],
+20 silly audit   'https-proxy-agent': [ '7.0.6', '5.0.1' ],
+20 silly audit   'human-signals': [ '2.1.0' ],
+20 silly audit   hyperdyperid: [ '1.2.0' ],
+20 silly audit   'icss-utils': [ '5.1.0' ],
+20 silly audit   'ignore-walk': [ '8.0.0' ],
+20 silly audit   minimatch: [ '10.0.3', '9.0.5', '3.1.2' ],
+20 silly audit   'image-size': [ '0.5.5' ],
+20 silly audit   immutable: [ '5.1.4' ],
+20 silly audit   'import-fresh': [ '3.3.1' ],
+20 silly audit   'import-local': [ '3.2.0' ],
+20 silly audit   imurmurhash: [ '0.1.4' ],
+20 silly audit   inflight: [ '1.0.6' ],
+20 silly audit   inherits: [ '2.0.4', '2.0.3' ],
+20 silly audit   ini: [ '5.0.0' ],
+20 silly audit   'ip-address': [ '10.0.1' ],
+20 silly audit   'ipaddr.js': [ '1.9.1', '2.2.0' ],
+20 silly audit   'is-arrayish': [ '0.2.1' ],
+20 silly audit   'is-binary-path': [ '2.1.0' ],
+20 silly audit   'is-core-module': [ '2.16.1' ],
+20 silly audit   'is-docker': [ '3.0.0' ],
+20 silly audit   'is-extglob': [ '2.1.1' ],
+20 silly audit   'is-fullwidth-code-point': [ '4.0.0', '3.0.0', '5.1.0' ],
+20 silly audit   'is-generator-fn': [ '2.1.0' ],
+20 silly audit   'is-glob': [ '4.0.3' ],
+20 silly audit   'is-inside-container': [ '1.0.0' ],
+20 silly audit   'is-interactive': [ '2.0.0' ],
+20 silly audit   'is-network-error': [ '1.3.0' ],
+20 silly audit   'is-number': [ '7.0.0' ],
+20 silly audit   'is-plain-obj': [ '3.0.0' ],
+20 silly audit   'is-potential-custom-element-name': [ '1.0.1' ],
+20 silly audit   'is-promise': [ '4.0.0' ],
+20 silly audit   'is-stream': [ '2.0.1' ],
+20 silly audit   'is-unicode-supported': [ '2.1.0', '1.3.0' ],
+20 silly audit   'is-what': [ '3.14.1' ],
+20 silly audit   'is-wsl': [ '3.1.0' ],
+20 silly audit   isarray: [ '1.0.0' ],
+20 silly audit   isobject: [ '3.0.1' ],
+20 silly audit   'istanbul-lib-coverage': [ '3.2.2' ],
+20 silly audit   'istanbul-lib-instrument': [ '6.0.3' ],
+20 silly audit   'istanbul-lib-report': [ '3.0.1' ],
+20 silly audit   'make-dir': [ '4.0.0', '2.1.0' ],
+20 silly audit   'istanbul-lib-source-maps': [ '5.0.6' ],
+20 silly audit   'istanbul-reports': [ '3.2.0' ],
+20 silly audit   jackspeak: [ '3.4.3' ],
+20 silly audit   jest: [ '30.2.0' ],
+20 silly audit   'jest-changed-files': [ '30.2.0' ],
+20 silly audit   'jest-circus': [ '30.2.0' ],
+20 silly audit   'jest-cli': [ '30.2.0' ],
+20 silly audit   'strip-ansi': [ '6.0.1', '7.1.2' ],
+20 silly audit   yargs: [ '17.7.2', '18.0.0' ],
+20 silly audit   'yargs-parser': [ '21.1.1', '22.0.0' ],
+20 silly audit   'jest-config': [ '30.2.0' ],
+20 silly audit   'jest-diff': [ '30.2.0' ],
+20 silly audit   'jest-docblock': [ '30.2.0' ],
+20 silly audit   'jest-each': [ '30.2.0' ],
+20 silly audit   'jest-environment-jsdom': [ '29.7.0' ],
+20 silly audit   'jest-message-util': [ '29.7.0', '30.2.0' ],
+20 silly audit   'jest-mock': [ '29.7.0', '30.2.0' ],
+20 silly audit   'jest-environment-node': [ '30.2.0' ],
+20 silly audit   'jest-haste-map': [ '30.2.0' ],
+20 silly audit   'jest-leak-detector': [ '30.2.0' ],
+20 silly audit   'jest-matcher-utils': [ '30.2.0' ],
+20 silly audit   'jest-pnp-resolver': [ '1.2.3' ],
+20 silly audit   'jest-regex-util': [ '30.0.1' ],
+20 silly audit   'jest-resolve': [ '30.2.0' ],
+20 silly audit   'jest-resolve-dependencies': [ '30.2.0' ],
+20 silly audit   'jest-runner': [ '30.2.0' ],
+20 silly audit   'source-map-support': [ '0.5.13', '0.5.21' ],
+20 silly audit   'jest-runtime': [ '30.2.0' ],
+20 silly audit   'jest-snapshot': [ '30.2.0' ],
+20 silly audit   'jest-validate': [ '30.2.0' ],
+20 silly audit   'jest-watcher': [ '30.2.0' ],
+20 silly audit   jiti: [ '1.21.7' ],
+20 silly audit   'js-tokens': [ '4.0.0' ],
+20 silly audit   jsdom: [ '20.0.3' ],
+20 silly audit   jsesc: [ '3.1.0' ],
+20 silly audit   'json-parse-even-better-errors': [ '4.0.0', '2.3.1' ],
+20 silly audit   json5: [ '2.2.3' ],
+20 silly audit   'jsonc-parser': [ '3.3.1' ],
+20 silly audit   jsonparse: [ '1.3.1' ],
+20 silly audit   'karma-source-map-support': [ '1.4.0' ],
+20 silly audit   'kind-of': [ '6.0.3' ],
+20 silly audit   'launch-editor': [ '2.11.1' ],
+20 silly audit   less: [ '4.4.0' ],
+20 silly audit   'less-loader': [ '12.3.0' ],
+20 silly audit   leven: [ '3.1.0' ],
+20 silly audit   'license-webpack-plugin': [ '4.0.2' ],
+20 silly audit   'lines-and-columns': [ '1.2.4' ],
+20 silly audit   listr2: [ '9.0.1' ],
+20 silly audit   lmdb: [ '3.4.2' ],
+20 silly audit   'loader-runner': [ '4.3.1' ],
+20 silly audit   lodash: [ '4.17.21' ],
+20 silly audit   'lodash.debounce': [ '4.0.8' ],
+20 silly audit   'lodash.memoize': [ '4.1.2' ],
+20 silly audit   'log-symbols': [ '6.0.0' ],
+20 silly audit   'log-update': [ '6.1.0' ],
+20 silly audit   'slice-ansi': [ '7.1.2', '5.0.0' ],
+20 silly audit   'magic-string': [ '0.30.17' ],
+20 silly audit   'make-error': [ '1.3.6' ],
+20 silly audit   'make-fetch-happen': [ '14.0.3' ],
+20 silly audit   makeerror: [ '1.0.12' ],
+20 silly audit   'math-intrinsics': [ '1.1.0' ],
+20 silly audit   'media-typer': [ '1.1.0', '0.3.0' ],
+20 silly audit   memfs: [ '4.49.0' ],
+20 silly audit   'merge-descriptors': [ '2.0.0', '1.0.3' ],
+20 silly audit   'merge-stream': [ '2.0.0' ],
+20 silly audit   merge2: [ '1.4.1' ],
+20 silly audit   methods: [ '1.1.2' ],
+20 silly audit   micromatch: [ '4.0.8' ],
+20 silly audit   mime: [ '1.6.0' ],
+20 silly audit   'mimic-fn': [ '2.1.0' ],
+20 silly audit   'mimic-function': [ '5.0.1' ],
+20 silly audit   'mini-css-extract-plugin': [ '2.9.4' ],
+20 silly audit   'minimalistic-assert': [ '1.0.1' ],
+20 silly audit   minimist: [ '1.2.8' ],
+20 silly audit   minipass: [ '7.1.2', '3.3.6', '5.0.0' ],
+20 silly audit   'minipass-collect': [ '2.0.1' ],
+20 silly audit   'minipass-fetch': [ '4.0.1' ],
+20 silly audit   'minipass-flush': [ '1.0.5' ],
+20 silly audit   'minipass-pipeline': [ '1.2.4' ],
+20 silly audit   'minipass-sized': [ '1.0.3' ],
+20 silly audit   minizlib: [ '3.1.0', '2.1.2' ],
+20 silly audit   mkdirp: [ '1.0.4' ],
+20 silly audit   mrmime: [ '2.0.1' ],
+20 silly audit   msgpackr: [ '1.11.5' ],
+20 silly audit   'msgpackr-extract': [ '3.0.3' ],
+20 silly audit   'multicast-dns': [ '7.2.5' ],
+20 silly audit   'mute-stream': [ '2.0.0' ],
+20 silly audit   nanoid: [ '3.3.11' ],
+20 silly audit   'napi-postinstall': [ '0.3.4' ],
+20 silly audit   'natural-compare': [ '1.4.0' ],
+20 silly audit   needle: [ '3.3.1' ],
+20 silly audit   'neo-async': [ '2.6.2' ],
+20 silly audit   'node-forge': [ '1.3.1' ],
+20 silly audit   'node-gyp': [ '11.5.0' ],
+20 silly audit   'node-gyp-build-optional-packages': [ '5.2.2' ],
+20 silly audit   'node-int64': [ '0.4.0' ],
+20 silly audit   'node-releases': [ '2.0.25' ],
+20 silly audit   nopt: [ '8.1.0' ],
+20 silly audit   'normalize-path': [ '3.0.0' ],
+20 silly audit   'normalize-range': [ '0.1.2' ],
+20 silly audit   'npm-bundled': [ '4.0.0' ],
+20 silly audit   'npm-install-checks': [ '7.1.2' ],
+20 silly audit   'npm-normalize-package-bin': [ '4.0.0' ],
+20 silly audit   'npm-package-arg': [ '13.0.0', '12.0.2' ],
+20 silly audit   'npm-packlist': [ '10.0.2' ],
+20 silly audit   'npm-pick-manifest': [ '10.0.0' ],
+20 silly audit   'npm-registry-fetch': [ '18.0.2' ],
+20 silly audit   'npm-run-path': [ '4.0.1' ],
+20 silly audit   'nth-check': [ '2.1.1' ],
+20 silly audit   nwsapi: [ '2.2.22' ],
+20 silly audit   'object-assign': [ '4.1.1' ],
+20 silly audit   'object-inspect': [ '1.13.4' ],
+20 silly audit   obuf: [ '1.1.2' ],
+20 silly audit   'on-finished': [ '2.4.1' ],
+20 silly audit   'on-headers': [ '1.1.0' ],
+20 silly audit   once: [ '1.4.0' ],
+20 silly audit   open: [ '10.2.0' ],
+20 silly audit   ora: [ '8.2.0' ],
+20 silly audit   'ordered-binary': [ '1.6.0' ],
+20 silly audit   'p-map': [ '7.0.3' ],
+20 silly audit   'p-retry': [ '6.2.1' ],
+20 silly audit   retry: [ '0.13.1', '0.12.0' ],
+20 silly audit   'p-try': [ '2.2.0' ],
+20 silly audit   'package-json-from-dist': [ '1.0.1' ],
+20 silly audit   pacote: [ '21.0.0' ],
+20 silly audit   'parent-module': [ '1.0.1' ],
+20 silly audit   'parse-json': [ '5.2.0' ],
+20 silly audit   'parse-node-version': [ '1.0.1' ],
+20 silly audit   'parse5-html-rewriting-stream': [ '8.0.0' ],
+20 silly audit   'parse5-sax-parser': [ '8.0.0' ],
+20 silly audit   parseurl: [ '1.3.3' ],
+20 silly audit   'path-exists': [ '4.0.0' ],
+20 silly audit   'path-is-absolute': [ '1.0.1' ],
+20 silly audit   'path-key': [ '3.1.1' ],
+20 silly audit   'path-parse': [ '1.0.7' ],
+20 silly audit   'path-scurry': [ '1.11.1' ],
+20 silly audit   'path-to-regexp': [ '8.3.0', '0.1.12' ],
+20 silly audit   picocolors: [ '1.1.1' ],
+20 silly audit   pify: [ '4.0.1' ],
+20 silly audit   pirates: [ '4.0.7' ],
+20 silly audit   piscina: [ '5.1.3' ],
+20 silly audit   'pkce-challenge': [ '5.0.0' ],
+20 silly audit   'pkg-dir': [ '4.2.0' ],
+20 silly audit   postcss: [ '8.5.6' ],
+20 silly audit   'postcss-loader': [ '8.1.1' ],
+20 silly audit   'postcss-media-query-parser': [ '0.2.3' ],
+20 silly audit   'postcss-modules-extract-imports': [ '3.1.0' ],
+20 silly audit   'postcss-modules-local-by-default': [ '4.2.0' ],
+20 silly audit   'postcss-modules-scope': [ '3.2.1' ],
+20 silly audit   'postcss-modules-values': [ '4.0.0' ],
+20 silly audit   'postcss-selector-parser': [ '7.1.0' ],
+20 silly audit   'postcss-value-parser': [ '4.2.0' ],
+20 silly audit   'proc-log': [ '5.0.0' ],
+20 silly audit   'process-nextick-args': [ '2.0.1' ],
+20 silly audit   'promise-retry': [ '2.0.1' ],
+20 silly audit   'proxy-addr': [ '2.0.7' ],
+20 silly audit   prr: [ '1.0.1' ],
+20 silly audit   psl: [ '1.15.0' ],
+20 silly audit   punycode: [ '2.3.1' ],
+20 silly audit   'pure-rand': [ '7.0.1' ],
+20 silly audit   qs: [ '6.14.0', '6.13.0' ],
+20 silly audit   querystringify: [ '2.2.0' ],
+20 silly audit   'queue-microtask': [ '1.2.3' ],
+20 silly audit   randombytes: [ '2.1.0' ],
+20 silly audit   'range-parser': [ '1.2.1' ],
+20 silly audit   'raw-body': [ '3.0.1', '2.5.2' ],
+20 silly audit   'react-is': [ '18.3.1' ],
+20 silly audit   readdirp: [ '4.1.2', '3.6.0' ],
+20 silly audit   'reflect-metadata': [ '0.2.2' ],
+20 silly audit   regenerate: [ '1.4.2' ],
+20 silly audit   'regenerate-unicode-properties': [ '10.2.2' ],
+20 silly audit   'regex-parser': [ '2.3.1' ],
+20 silly audit   'regexpu-core': [ '6.4.0' ],
+20 silly audit   regjsgen: [ '0.8.0' ],
+20 silly audit   regjsparser: [ '0.13.0' ],
+20 silly audit   'require-directory': [ '2.1.1' ],
+20 silly audit   'require-from-string': [ '2.0.2' ],
+20 silly audit   'requires-port': [ '1.0.0' ],
+20 silly audit   resolve: [ '1.22.10' ],
+20 silly audit   'resolve-cwd': [ '3.0.0' ],
+20 silly audit   'resolve-url-loader': [ '5.0.0' ],
+20 silly audit   'restore-cursor': [ '5.1.0' ],
+20 silly audit   reusify: [ '1.1.0' ],
+20 silly audit   rfdc: [ '1.4.1' ],
+20 silly audit   rollup: [ '4.52.3' ],
+20 silly audit   router: [ '2.2.0' ],
+20 silly audit   'run-applescript': [ '7.1.0' ],
+20 silly audit   'run-parallel': [ '1.2.0' ],
+20 silly audit   rxjs: [ '7.8.2' ],
+20 silly audit   'safer-buffer': [ '2.1.2' ],
+20 silly audit   sass: [ '1.90.0' ],
+20 silly audit   'sass-loader': [ '16.0.5' ],
+20 silly audit   sax: [ '1.4.1' ],
+20 silly audit   saxes: [ '6.0.0' ],
+20 silly audit   'schema-utils': [ '4.3.3' ],
+20 silly audit   'select-hose': [ '2.0.0' ],
+20 silly audit   selfsigned: [ '2.4.1' ],
+20 silly audit   send: [ '1.2.0', '0.19.0' ],
+20 silly audit   'serialize-javascript': [ '6.0.2' ],
+20 silly audit   'serve-index': [ '1.9.1' ],
+20 silly audit   setprototypeof: [ '1.1.0', '1.2.0' ],
+20 silly audit   'serve-static': [ '2.2.0', '1.16.2' ],
+20 silly audit   'shallow-clone': [ '3.0.1' ],
+20 silly audit   'shebang-command': [ '2.0.0' ],
+20 silly audit   'shebang-regex': [ '3.0.0' ],
+20 silly audit   'shell-quote': [ '1.8.3' ],
+20 silly audit   'side-channel': [ '1.1.0' ],
+20 silly audit   'side-channel-list': [ '1.0.0' ],
+20 silly audit   'side-channel-map': [ '1.0.1' ],
+20 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+20 silly audit   sigstore: [ '3.1.0' ],
+20 silly audit   slash: [ '3.0.0' ],
+20 silly audit   'smart-buffer': [ '4.2.0' ],
+20 silly audit   sockjs: [ '0.3.24' ],
+20 silly audit   socks: [ '2.8.7' ],
+20 silly audit   'socks-proxy-agent': [ '8.0.5' ],
+20 silly audit   'source-map-js': [ '1.2.1' ],
+20 silly audit   'source-map-loader': [ '5.0.0' ],
+20 silly audit   'spdx-correct': [ '3.2.0' ],
+20 silly audit   'spdx-exceptions': [ '2.5.0' ],
+20 silly audit   'spdx-expression-parse': [ '3.0.1' ],
+20 silly audit   'spdx-license-ids': [ '3.0.22' ],
+20 silly audit   spdy: [ '4.0.2' ],
+20 silly audit   'spdy-transport': [ '3.0.0' ],
+20 silly audit   'sprintf-js': [ '1.0.3' ],
+20 silly audit   ssri: [ '12.0.0' ],
+20 silly audit   'stack-utils': [ '2.0.6' ],
+20 silly audit   'stdin-discarder': [ '0.2.2' ],
+20 silly audit   'string-length': [ '4.0.2' ],
+20 silly audit   'strip-bom': [ '4.0.0', '3.0.0' ],
+20 silly audit   'strip-final-newline': [ '2.0.0' ],
+20 silly audit   'strip-json-comments': [ '3.1.1' ],
+20 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+20 silly audit   'symbol-tree': [ '3.2.4' ],
+20 silly audit   synckit: [ '0.11.11' ],
+20 silly audit   tapable: [ '2.3.0' ],
+20 silly audit   terser: [ '5.43.1' ],
+20 silly audit   'terser-webpack-plugin': [ '5.3.14' ],
+20 silly audit   'test-exclude': [ '6.0.0' ],
+20 silly audit   thingies: [ '2.5.0' ],
+20 silly audit   thunky: [ '1.1.0' ],
+20 silly audit   tinyglobby: [ '0.2.14', '0.2.15' ],
+20 silly audit   tmpl: [ '1.0.5' ],
+20 silly audit   'to-regex-range': [ '5.0.1' ],
+20 silly audit   toidentifier: [ '1.0.1' ],
+20 silly audit   'tough-cookie': [ '4.1.4' ],
+20 silly audit   tr46: [ '3.0.0' ],
+20 silly audit   'tree-dump': [ '1.1.0' ],
+20 silly audit   'tree-kill': [ '1.2.2' ],
+20 silly audit   'ts-jest': [ '29.4.5' ],
+20 silly audit   'ts-node': [ '10.9.2' ],
+20 silly audit   'tsconfig-paths': [ '4.2.0' ],
+20 silly audit   tslib: [ '2.8.1' ],
+20 silly audit   'tuf-js': [ '3.1.0' ],
+20 silly audit   'type-detect': [ '4.0.8' ],
+20 silly audit   'type-is': [ '2.0.1', '1.6.18' ],
+20 silly audit   'typed-assert': [ '1.0.9' ],
+20 silly audit   typescript: [ '5.8.2' ],
+20 silly audit   'uglify-js': [ '3.19.3' ],
+20 silly audit   'undici-types': [ '7.14.0' ],
+20 silly audit   'unicode-canonical-property-names-ecmascript': [ '2.0.1' ],
+20 silly audit   'unicode-match-property-ecmascript': [ '2.0.0' ],
+20 silly audit   'unicode-match-property-value-ecmascript': [ '2.2.1' ],
+20 silly audit   'unicode-property-aliases-ecmascript': [ '2.2.0' ],
+20 silly audit   'unique-filename': [ '4.0.0' ],
+20 silly audit   'unique-slug': [ '5.0.0' ],
+20 silly audit   universalify: [ '0.2.0' ],
+20 silly audit   unpipe: [ '1.0.0' ],
+20 silly audit   'unrs-resolver': [ '1.11.1' ],
+20 silly audit   'update-browserslist-db': [ '1.1.3' ],
+20 silly audit   'uri-js': [ '4.4.1' ],
+20 silly audit   'url-parse': [ '1.5.10' ],
+20 silly audit   'util-deprecate': [ '1.0.2' ],
+20 silly audit   'utils-merge': [ '1.0.1' ],
+20 silly audit   uuid: [ '8.3.2' ],
+20 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+20 silly audit   'v8-to-istanbul': [ '9.3.0' ],
+20 silly audit   'validate-npm-package-license': [ '3.0.4' ],
+20 silly audit   'validate-npm-package-name': [ '6.0.2' ],
+20 silly audit   vary: [ '1.1.2' ],
+20 silly audit   vite: [ '7.1.5' ],
+20 silly audit   'w3c-xmlserializer': [ '4.0.0' ],
+20 silly audit   walker: [ '1.0.8' ],
+20 silly audit   watchpack: [ '2.4.4' ],
+20 silly audit   wbuf: [ '1.7.3' ],
+20 silly audit   'weak-lru-cache': [ '1.2.2' ],
+20 silly audit   'webidl-conversions': [ '7.0.0' ],
+20 silly audit   webpack: [ '5.101.2' ],
+20 silly audit   'webpack-dev-middleware': [ '7.4.2' ],
+20 silly audit   'webpack-dev-server': [ '5.2.2' ],
+20 silly audit   'webpack-merge': [ '6.0.1' ],
+20 silly audit   'webpack-sources': [ '3.3.3' ],
+20 silly audit   'webpack-subresource-integrity': [ '5.1.0' ],
+20 silly audit   'websocket-driver': [ '0.7.4' ],
+20 silly audit   'websocket-extensions': [ '0.1.4' ],
+20 silly audit   'whatwg-encoding': [ '2.0.0' ],
+20 silly audit   'whatwg-mimetype': [ '3.0.0' ],
+20 silly audit   'whatwg-url': [ '11.0.0' ],
+20 silly audit   wildcard: [ '2.0.1' ],
+20 silly audit   wordwrap: [ '1.0.0' ],
+20 silly audit   wrappy: [ '1.0.2' ],
+20 silly audit   'write-file-atomic': [ '5.0.1' ],
+20 silly audit   ws: [ '8.18.3' ],
+20 silly audit   'wsl-utils': [ '0.1.0' ],
+20 silly audit   'xml-name-validator': [ '4.0.0' ],
+20 silly audit   xmlchars: [ '2.2.0' ],
+20 silly audit   y18n: [ '5.0.8' ],
+20 silly audit   yn: [ '3.1.1' ],
+20 silly audit   'yocto-queue': [ '0.1.0' ],
+20 silly audit   'yoctocolors-cjs': [ '2.1.3' ],
+20 silly audit   zod: [ '3.25.76' ],
+20 silly audit   'zod-to-json-schema': [ '3.24.6' ],
+20 silly audit   'zone.js': [ '0.15.1' ],
+20 silly audit   '@angular/platform-browser-dynamic': [ '20.3.6' ]
+20 silly audit }
+21 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-win32-x64-msvc
+22 silly reify mark deleted [
+22 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-win32-x64-msvc'
+22 silly reify ]
+23 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-win32-ia32-msvc
+24 silly reify mark deleted [
+24 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-win32-ia32-msvc'
+24 silly reify ]
+25 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-win32-arm64-msvc
+26 silly reify mark deleted [
+26 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-win32-arm64-msvc'
+26 silly reify ]
+27 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-wasm32-wasi
+28 silly reify mark deleted [
+28 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-wasm32-wasi'
+28 silly reify ]
+29 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/wasm-runtime
+30 silly reify mark deleted [
+30 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/wasm-runtime'
+30 silly reify ]
+31 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@emnapi/core
+32 silly reify mark deleted [
+32 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@emnapi/core'
+32 silly reify ]
+33 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@emnapi/runtime
+34 silly reify mark deleted [
+34 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@emnapi/runtime'
+34 silly reify ]
+35 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@tybys/wasm-util
+36 silly reify mark deleted [
+36 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@tybys/wasm-util'
+36 silly reify ]
+37 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@emnapi/wasi-threads
+38 silly reify mark deleted [
+38 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@emnapi/wasi-threads'
+38 silly reify ]
+39 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-x64-musl
+40 silly reify mark deleted [
+40 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-x64-musl'
+40 silly reify ]
+41 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-x64-gnu
+42 silly reify mark deleted [
+42 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-x64-gnu'
+42 silly reify ]
+43 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-s390x-gnu
+44 silly reify mark deleted [
+44 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-s390x-gnu'
+44 silly reify ]
+45 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-riscv64-musl
+46 silly reify mark deleted [
+46 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-riscv64-musl'
+46 silly reify ]
+47 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-riscv64-gnu
+48 silly reify mark deleted [
+48 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-riscv64-gnu'
+48 silly reify ]
+49 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-ppc64-gnu
+50 silly reify mark deleted [
+50 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-ppc64-gnu'
+50 silly reify ]
+51 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-arm64-musl
+52 silly reify mark deleted [
+52 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-arm64-musl'
+52 silly reify ]
+53 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-arm64-gnu
+54 silly reify mark deleted [
+54 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-arm64-gnu'
+54 silly reify ]
+55 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-arm-musleabihf
+56 silly reify mark deleted [
+56 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-arm-musleabihf'
+56 silly reify ]
+57 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-arm-gnueabihf
+58 silly reify mark deleted [
+58 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-linux-arm-gnueabihf'
+58 silly reify ]
+59 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-freebsd-x64
+60 silly reify mark deleted [
+60 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-freebsd-x64'
+60 silly reify ]
+61 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-darwin-arm64
+62 silly reify mark deleted [
+62 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-darwin-arm64'
+62 silly reify ]
+63 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-android-arm64
+64 silly reify mark deleted [
+64 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-android-arm64'
+64 silly reify ]
+65 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-android-arm-eabi
+66 silly reify mark deleted [
+66 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@unrs/resolver-binding-android-arm-eabi'
+66 silly reify ]
+67 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-win32-x64-msvc
+68 silly reify mark deleted [
+68 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-win32-x64-msvc'
+68 silly reify ]
+69 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-win32-x64-gnu
+70 silly reify mark deleted [
+70 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-win32-x64-gnu'
+70 silly reify ]
+71 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-win32-ia32-msvc
+72 silly reify mark deleted [
+72 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-win32-ia32-msvc'
+72 silly reify ]
+73 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-win32-arm64-msvc
+74 silly reify mark deleted [
+74 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-win32-arm64-msvc'
+74 silly reify ]
+75 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-openharmony-arm64
+76 silly reify mark deleted [
+76 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-openharmony-arm64'
+76 silly reify ]
+77 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-x64-musl
+78 silly reify mark deleted [
+78 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-x64-musl'
+78 silly reify ]
+79 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-x64-gnu
+80 silly reify mark deleted [
+80 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-x64-gnu'
+80 silly reify ]
+81 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-s390x-gnu
+82 silly reify mark deleted [
+82 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-s390x-gnu'
+82 silly reify ]
+83 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-riscv64-musl
+84 silly reify mark deleted [
+84 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-riscv64-musl'
+84 silly reify ]
+85 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-riscv64-gnu
+86 silly reify mark deleted [
+86 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-riscv64-gnu'
+86 silly reify ]
+87 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-ppc64-gnu
+88 silly reify mark deleted [
+88 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-ppc64-gnu'
+88 silly reify ]
+89 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-loong64-gnu
+90 silly reify mark deleted [
+90 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-loong64-gnu'
+90 silly reify ]
+91 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-arm64-musl
+92 silly reify mark deleted [
+92 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-arm64-musl'
+92 silly reify ]
+93 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-arm64-gnu
+94 silly reify mark deleted [
+94 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-arm64-gnu'
+94 silly reify ]
+95 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-arm-musleabihf
+96 silly reify mark deleted [
+96 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-arm-musleabihf'
+96 silly reify ]
+97 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-arm-gnueabihf
+98 silly reify mark deleted [
+98 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-linux-arm-gnueabihf'
+98 silly reify ]
+99 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-freebsd-x64
+100 silly reify mark deleted [
+100 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-freebsd-x64'
+100 silly reify ]
+101 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-freebsd-arm64
+102 silly reify mark deleted [
+102 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-freebsd-arm64'
+102 silly reify ]
+103 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-darwin-arm64
+104 silly reify mark deleted [
+104 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-darwin-arm64'
+104 silly reify ]
+105 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-android-arm64
+106 silly reify mark deleted [
+106 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-android-arm64'
+106 silly reify ]
+107 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-android-arm-eabi
+108 silly reify mark deleted [
+108 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@rollup/rollup-android-arm-eabi'
+108 silly reify ]
+109 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-win32-x64
+110 silly reify mark deleted [
+110 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-win32-x64'
+110 silly reify ]
+111 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-win32-ia32
+112 silly reify mark deleted [
+112 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-win32-ia32'
+112 silly reify ]
+113 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-win32-arm64
+114 silly reify mark deleted [
+114 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-win32-arm64'
+114 silly reify ]
+115 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-x64-musl
+116 silly reify mark deleted [
+116 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-x64-musl'
+116 silly reify ]
+117 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-x64-glibc
+118 silly reify mark deleted [
+118 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-x64-glibc'
+118 silly reify ]
+119 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-arm64-musl
+120 silly reify mark deleted [
+120 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-arm64-musl'
+120 silly reify ]
+121 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-arm64-glibc
+122 silly reify mark deleted [
+122 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-arm64-glibc'
+122 silly reify ]
+123 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-arm-musl
+124 silly reify mark deleted [
+124 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-arm-musl'
+124 silly reify ]
+125 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-arm-glibc
+126 silly reify mark deleted [
+126 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-linux-arm-glibc'
+126 silly reify ]
+127 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-freebsd-x64
+128 silly reify mark deleted [
+128 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-freebsd-x64'
+128 silly reify ]
+129 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-darwin-arm64
+130 silly reify mark deleted [
+130 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-darwin-arm64'
+130 silly reify ]
+131 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-android-arm64
+132 silly reify mark deleted [
+132 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@parcel/watcher-android-arm64'
+132 silly reify ]
+133 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-win32-x64-msvc
+134 silly reify mark deleted [
+134 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-win32-x64-msvc'
+134 silly reify ]
+135 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-win32-ia32-msvc
+136 silly reify mark deleted [
+136 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-win32-ia32-msvc'
+136 silly reify ]
+137 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-win32-arm64-msvc
+138 silly reify mark deleted [
+138 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-win32-arm64-msvc'
+138 silly reify ]
+139 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-openharmony-arm64
+140 silly reify mark deleted [
+140 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-openharmony-arm64'
+140 silly reify ]
+141 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-x64-musl
+142 silly reify mark deleted [
+142 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-x64-musl'
+142 silly reify ]
+143 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-x64-gnu
+144 silly reify mark deleted [
+144 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-x64-gnu'
+144 silly reify ]
+145 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-s390x-gnu
+146 silly reify mark deleted [
+146 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-s390x-gnu'
+146 silly reify ]
+147 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-riscv64-gnu
+148 silly reify mark deleted [
+148 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-riscv64-gnu'
+148 silly reify ]
+149 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-ppc64-gnu
+150 silly reify mark deleted [
+150 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-ppc64-gnu'
+150 silly reify ]
+151 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-arm64-musl
+152 silly reify mark deleted [
+152 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-arm64-musl'
+152 silly reify ]
+153 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-arm64-gnu
+154 silly reify mark deleted [
+154 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-arm64-gnu'
+154 silly reify ]
+155 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-arm-gnueabihf
+156 silly reify mark deleted [
+156 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-linux-arm-gnueabihf'
+156 silly reify ]
+157 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-freebsd-x64
+158 silly reify mark deleted [
+158 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-freebsd-x64'
+158 silly reify ]
+159 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-darwin-arm64
+160 silly reify mark deleted [
+160 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-darwin-arm64'
+160 silly reify ]
+161 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-android-arm64
+162 silly reify mark deleted [
+162 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-android-arm64'
+162 silly reify ]
+163 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-android-arm-eabi
+164 silly reify mark deleted [
+164 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@napi-rs/nice-android-arm-eabi'
+164 silly reify ]
+165 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-win32-x64
+166 silly reify mark deleted [
+166 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-win32-x64'
+166 silly reify ]
+167 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-linux-x64
+168 silly reify mark deleted [
+168 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-linux-x64'
+168 silly reify ]
+169 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm64
+170 silly reify mark deleted [
+170 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm64'
+170 silly reify ]
+171 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm
+172 silly reify mark deleted [
+172 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-linux-arm'
+172 silly reify ]
+173 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-darwin-arm64
+174 silly reify mark deleted [
+174 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@msgpackr-extract/msgpackr-extract-darwin-arm64'
+174 silly reify ]
+175 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-win32-x64
+176 silly reify mark deleted [
+176 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-win32-x64'
+176 silly reify ]
+177 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-win32-arm64
+178 silly reify mark deleted [
+178 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-win32-arm64'
+178 silly reify ]
+179 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-linux-x64
+180 silly reify mark deleted [
+180 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-linux-x64'
+180 silly reify ]
+181 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-linux-arm64
+182 silly reify mark deleted [
+182 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-linux-arm64'
+182 silly reify ]
+183 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-linux-arm
+184 silly reify mark deleted [
+184 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-linux-arm'
+184 silly reify ]
+185 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-darwin-arm64
+186 silly reify mark deleted [
+186 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@lmdb/lmdb-darwin-arm64'
+186 silly reify ]
+187 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/win32-x64
+188 silly reify mark deleted [
+188 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/win32-x64'
+188 silly reify ]
+189 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/win32-ia32
+190 silly reify mark deleted [
+190 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/win32-ia32'
+190 silly reify ]
+191 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/win32-arm64
+192 silly reify mark deleted [
+192 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/win32-arm64'
+192 silly reify ]
+193 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/sunos-x64
+194 silly reify mark deleted [
+194 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/sunos-x64'
+194 silly reify ]
+195 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/openharmony-arm64
+196 silly reify mark deleted [
+196 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/openharmony-arm64'
+196 silly reify ]
+197 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/openbsd-x64
+198 silly reify mark deleted [
+198 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/openbsd-x64'
+198 silly reify ]
+199 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/openbsd-arm64
+200 silly reify mark deleted [
+200 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/openbsd-arm64'
+200 silly reify ]
+201 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/netbsd-x64
+202 silly reify mark deleted [
+202 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/netbsd-x64'
+202 silly reify ]
+203 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/netbsd-arm64
+204 silly reify mark deleted [
+204 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/netbsd-arm64'
+204 silly reify ]
+205 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-x64
+206 silly reify mark deleted [
+206 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-x64'
+206 silly reify ]
+207 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-s390x
+208 silly reify mark deleted [
+208 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-s390x'
+208 silly reify ]
+209 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-riscv64
+210 silly reify mark deleted [
+210 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-riscv64'
+210 silly reify ]
+211 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-ppc64
+212 silly reify mark deleted [
+212 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-ppc64'
+212 silly reify ]
+213 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-mips64el
+214 silly reify mark deleted [
+214 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-mips64el'
+214 silly reify ]
+215 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-loong64
+216 silly reify mark deleted [
+216 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-loong64'
+216 silly reify ]
+217 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-ia32
+218 silly reify mark deleted [
+218 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-ia32'
+218 silly reify ]
+219 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-arm64
+220 silly reify mark deleted [
+220 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-arm64'
+220 silly reify ]
+221 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-arm
+222 silly reify mark deleted [
+222 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/linux-arm'
+222 silly reify ]
+223 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/freebsd-x64
+224 silly reify mark deleted [
+224 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/freebsd-x64'
+224 silly reify ]
+225 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/freebsd-arm64
+226 silly reify mark deleted [
+226 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/freebsd-arm64'
+226 silly reify ]
+227 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/darwin-arm64
+228 silly reify mark deleted [
+228 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/darwin-arm64'
+228 silly reify ]
+229 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/android-x64
+230 silly reify mark deleted [
+230 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/android-x64'
+230 silly reify ]
+231 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/android-arm64
+232 silly reify mark deleted [
+232 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/android-arm64'
+232 silly reify ]
+233 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/android-arm
+234 silly reify mark deleted [
+234 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/android-arm'
+234 silly reify ]
+235 verbose reify failed optional dependency /Users/octavioimazio/projects/santander/client/node_modules/@esbuild/aix-ppc64
+236 silly reify mark deleted [
+236 silly reify   '/Users/octavioimazio/projects/santander/client/node_modules/@esbuild/aix-ppc64'
+236 silly reify ]
+237 http cache @tybys/wasm-util@https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.1.tgz 1ms (cache hit)
+238 http cache @angular/platform-browser-dynamic@https://registry.npmjs.org/@angular/platform-browser-dynamic/-/platform-browser-dynamic-20.3.6.tgz 1ms (cache hit)
+239 http cache @napi-rs/wasm-runtime@https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-0.2.12.tgz 0ms (cache hit)
+240 http cache @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.5.0.tgz 0ms (cache hit)
+241 http cache @emnapi/core@https://registry.npmjs.org/@emnapi/core/-/core-1.5.0.tgz 0ms (cache hit)
+242 http cache @emnapi/wasi-threads@https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.1.0.tgz 0ms (cache hit)
+243 silly tarball no local data for @angular/platform-browser-dynamic@https://registry.npmjs.org/@angular/platform-browser-dynamic/-/platform-browser-dynamic-20.3.6.tgz. Extracting by manifest.
+244 http fetch GET 200 https://registry.npmjs.org/@angular/platform-browser-dynamic/-/platform-browser-dynamic-20.3.6.tgz 218ms (cache miss)
+245 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 281ms
+246 silly audit report {}
+247 silly ADD node_modules/@angular/platform-browser-dynamic
+248 silly ADD
+249 silly ADD
+250 silly ADD
+251 silly ADD
+252 silly ADD
+253 silly ADD
+254 silly ADD
+255 silly ADD
+256 silly ADD
+257 silly ADD
+258 silly ADD
+259 silly ADD
+260 silly ADD
+261 silly ADD
+262 silly ADD
+263 silly ADD
+264 silly ADD
+265 silly ADD
+266 silly ADD
+267 silly ADD
+268 silly ADD
+269 silly ADD
+270 silly ADD
+271 silly ADD
+272 silly ADD
+273 silly ADD
+274 silly ADD
+275 silly ADD
+276 silly ADD
+277 silly ADD
+278 silly ADD
+279 silly ADD
+280 silly ADD
+281 silly ADD
+282 silly ADD
+283 silly ADD
+284 silly ADD
+285 silly ADD
+286 silly ADD
+287 silly ADD
+288 silly ADD
+289 silly ADD
+290 silly ADD
+291 silly ADD
+292 silly ADD
+293 silly ADD
+294 silly ADD
+295 silly ADD
+296 silly ADD
+297 silly ADD
+298 silly ADD
+299 silly ADD
+300 silly ADD
+301 silly ADD
+302 silly ADD
+303 silly ADD
+304 silly ADD
+305 silly ADD
+306 silly ADD
+307 silly ADD
+308 silly ADD
+309 silly ADD
+310 silly ADD
+311 silly ADD
+312 silly ADD
+313 silly ADD
+314 silly ADD
+315 silly ADD
+316 silly ADD
+317 silly ADD
+318 silly ADD
+319 silly ADD
+320 silly ADD
+321 silly ADD
+322 silly ADD
+323 silly ADD
+324 silly ADD
+325 silly ADD
+326 silly ADD
+327 silly ADD
+328 silly ADD
+329 silly ADD
+330 silly ADD
+331 silly ADD
+332 silly ADD
+333 silly ADD
+334 silly ADD
+335 silly ADD
+336 silly ADD
+337 silly ADD
+338 silly ADD
+339 silly ADD
+340 silly ADD
+341 silly ADD
+342 silly ADD
+343 silly ADD
+344 silly ADD
+345 silly ADD
+346 silly ADD
+347 silly ADD
+348 silly ADD
+349 silly ADD
+350 silly ADD
+351 silly ADD
+352 silly ADD
+353 silly ADD
+354 silly ADD
+355 silly ADD
+356 verbose cwd /Users/octavioimazio/projects/santander/client
+357 verbose os Darwin 24.6.0
+358 verbose node v22.20.0
+359 verbose npm  v10.9.3
+360 verbose exit 0
+361 info ok
